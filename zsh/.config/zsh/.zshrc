@@ -166,3 +166,6 @@ alias shdir='cd $HOME/Documents/Learnings/shell-scripting && tmux new-session -A
 
 # space at the start to keep command outta history
 setopt hist_ignore_space
+
+# Go binaries
+export PATH="$PATH:$(go env GOPATH)/bin"
